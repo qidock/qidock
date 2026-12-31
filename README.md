@@ -6,6 +6,12 @@ QiDock turns the Windows 10 and 11 taskbar into a floating glass dock with a wid
 
 ⬇ **[Download QiDock.exe](https://github.com/qidock/qidock/releases/latest)** (portable, no install) · ▶ **[Watch the 46-second tour on YouTube](https://youtu.be/9ljiXBjgl88)**
 
+Or install it with [winget](https://learn.microsoft.com/windows/package-manager/winget/):
+
+```powershell
+winget install QiDock.QiDock
+```
+
 | | |
 |:---:|:---:|
 | ![The music card growing out of the dock](docs/images/music.png) | ![Notification banners at the top of the screen](docs/images/notifications.png) |
